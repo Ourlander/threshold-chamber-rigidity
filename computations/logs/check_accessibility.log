@@ -1,8 +1,0 @@
-classes 20
-winning_pairs 31
-geometric_points 81856
-buffer_paths 30
-projected_paths 30
-lower_bfs_not_found 1
-upper_bfs_not_found 1
-PASS: bounded checks; BFS failure is not a nonaccessibility certificate.
