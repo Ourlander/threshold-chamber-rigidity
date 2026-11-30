@@ -1,5 +1,0 @@
-Paper: two successful pdflatex runs; 27 pages. No warnings matched in second-pass log. First and final PDF pages inspected.
-All Python sources parsed with ast.parse (not executed as mathematical experiments).
-All five Lean files copied unchanged; lexical screen for explicit sorry/admit/axiom/unsafe/native_decide passed. No Lean build performed.
-Historical computation logs preserved; no new full computation replay.
-Signed-author packaging pass (2026-11-30): author-supplied name, affiliation, correspondence, ORCID, funding and conflicts incorporated. ORCID checksum passes; identity and affiliation not independently verified. Mathematical body before formalization status unchanged; all five Lean files byte-identical. Two successful pdflatex runs, 27 pages; no matched compile warnings; first and final pages visually inspected. No new mathematical experiments or Lean builds. Repository URL, licenses, independent review and author responsibility checklist remain pending.
