@@ -1,0 +1,513 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file paper.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+
+LaTeX Warning: Reference `main' on page 1 undefined on input line 38.
+
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/s
+hare/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}]
+
+LaTeX Warning: Reference `main' on page 2 undefined on input line 44.
+
+
+LaTeX Warning: Reference `dummy-rigidity' on page 2 undefined on input line 44.
+
+
+
+LaTeX Warning: Reference `ordered' on page 2 undefined on input line 44.
+
+
+LaTeX Warning: Reference `finite' on page 2 undefined on input line 46.
+
+
+LaTeX Warning: Citation `lozin17' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `lozin' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `anthony' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `isbell' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `rosen' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `bruns' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `freixaskurz' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `weights' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `oneill' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `gluing' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `ciolan' on page 2 undefined on input line 48.
+
+
+LaTeX Warning: Citation `exponents' on page 2 undefined on input line 48.
+
+
+[2{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `dummyformula' on page 3 undefined on input line 70.
+
+
+[3] (/usr/share/texmf/tex/latex/lm/ot1lmss.fd)
+
+LaTeX Warning: Reference `dummy' on page 4 undefined on input line 90.
+
+
+LaTeX Warning: Reference `index' on page 4 undefined on input line 90.
+
+
+LaTeX Warning: Reference `product' on page 4 undefined on input line 95.
+
+
+LaTeX Warning: Reference `dummy' on page 4 undefined on input line 98.
+
+
+[4]
+
+LaTeX Warning: Reference `product' on page 5 undefined on input line 100.
+
+
+LaTeX Warning: Reference `dummy' on page 5 undefined on input line 112.
+
+
+LaTeX Warning: Reference `access' on page 5 undefined on input line 128.
+
+
+LaTeX Warning: Reference `dummyformula' on page 5 undefined on input line 128.
+
+
+[5]
+
+LaTeX Warning: Reference `product' on page 6 undefined on input line 130.
+
+
+LaTeX Warning: Reference `index' on page 6 undefined on input line 130.
+
+
+LaTeX Warning: Reference `facetone' on page 6 undefined on input line 130.
+
+
+LaTeX Warning: Reference `dummy' on page 6 undefined on input line 130.
+
+
+LaTeX Warning: Reference `translation' on page 6 undefined on input line 130.
+
+
+LaTeX Warning: Reference `translation' on page 6 undefined on input line 132.
+
+
+LaTeX Warning: Reference `translation' on page 6 undefined on input line 142.
+
+
+LaTeX Warning: Reference `parity' on page 6 undefined on input line 142.
+
+
+Underfull \hbox (badness 1009) in paragraph at lines 144--145
+[]\T1/lmr/m/n/10.95 For the up-per bound, pro-ceed along the re-duc-tion in-duc
+-tion, main-tain-ing a stan-dard
+
+[6]
+
+LaTeX Warning: Reference `canonical' on page 7 undefined on input line 163.
+
+
+LaTeX Warning: Reference `product' on page 7 undefined on input line 167.
+
+
+[7]
+
+LaTeX Warning: Reference `matrixsplit' on page 8 undefined on input line 182.
+
+
+LaTeX Warning: Reference `canonical' on page 8 undefined on input line 182.
+
+
+LaTeX Warning: Reference `exact' on page 8 undefined on input line 186.
+
+
+[8]
+
+LaTeX Warning: Reference `product' on page 9 undefined on input line 203.
+
+
+LaTeX Warning: Reference `canonical' on page 9 undefined on input line 203.
+
+
+[9]
+
+LaTeX Warning: Reference `product' on page 10 undefined on input line 223.
+
+
+LaTeX Warning: Reference `parity-monoid' on page 10 undefined on input line 239
+.
+
+
+[10]
+
+LaTeX Warning: Reference `monoid-lifts' on page 11 undefined on input line 254.
+
+
+
+LaTeX Warning: Reference `parity-monoid' on page 11 undefined on input line 254
+.
+
+
+LaTeX Warning: Reference `nested' on page 11 undefined on input line 267.
+
+
+[11]
+
+LaTeX Warning: Reference `nested' on page 12 undefined on input line 273.
+
+
+LaTeX Warning: Citation `bruns' on page 12 undefined on input line 288.
+
+
+LaTeX Warning: Reference `abstractclass' on page 12 undefined on input line 292
+.
+
+
+[12]
+
+LaTeX Warning: Reference `ci' on page 13 undefined on input line 334.
+
+
+[13]
+
+LaTeX Warning: Reference `eval' on page 14 undefined on input line 338.
+
+
+LaTeX Warning: Reference `presentation' on page 14 undefined on input line 340.
+
+
+
+[14]
+
+LaTeX Warning: Reference `eval' on page 15 undefined on input line 382.
+
+
+LaTeX Warning: Reference `atombound' on page 15 undefined on input line 389.
+
+
+LaTeX Warning: Reference `persist' on page 15 undefined on input line 390.
+
+
+LaTeX Warning: Reference `nested' on page 15 undefined on input line 394.
+
+
+LaTeX Warning: Reference `pairsep' on page 15 undefined on input line 397.
+
+
+[15]
+
+LaTeX Warning: Reference `eval' on page 16 undefined on input line 401.
+
+
+LaTeX Warning: Reference `persist' on page 16 undefined on input line 417.
+
+
+LaTeX Warning: Reference `admissible-test' on page 16 undefined on input line 4
+21.
+
+
+LaTeX Warning: Reference `monoid-lifts' on page 16 undefined on input line 425.
+
+
+
+[16]
+[17]
+
+LaTeX Warning: Reference `nested' on page 18 undefined on input line 455.
+
+
+LaTeX Warning: Reference `nocancel' on page 18 undefined on input line 455.
+
+
+LaTeX Warning: Reference `pairsep' on page 18 undefined on input line 455.
+
+
+LaTeX Warning: Reference `freeseparation' on page 18 undefined on input line 45
+5.
+
+
+LaTeX Warning: Reference `abstract-reconstruct' on page 18 undefined on input l
+ine 455.
+
+
+LaTeX Warning: Reference `nested' on page 18 undefined on input line 455.
+
+
+LaTeX Warning: Reference `eval' on page 18 undefined on input line 466.
+
+
+[18]
+
+LaTeX Warning: Reference `nested' on page 19 undefined on input line 473.
+
+
+LaTeX Warning: Reference `eval' on page 19 undefined on input line 481.
+
+
+LaTeX Warning: Reference `weightedbasis' on page 19 undefined on input line 481
+.
+
+
+LaTeX Warning: Reference `nocancel' on page 19 undefined on input line 492.
+
+
+LaTeX Warning: Reference `abstract-reconstruct' on page 19 undefined on input l
+ine 492.
+
+
+LaTeX Warning: Reference `pairsep' on page 19 undefined on input line 492.
+
+
+LaTeX Warning: Reference `freeseparation' on page 19 undefined on input line 49
+2.
+
+
+LaTeX Warning: Reference `reconstruct' on page 19 undefined on input line 492.
+
+
+LaTeX Warning: Reference `nested' on page 19 undefined on input line 492.
+
+
+LaTeX Warning: Reference `weightedbasis' on page 19 undefined on input line 492
+.
+
+
+[19]
+
+LaTeX Warning: Reference `dummy' on page 20 undefined on input line 502.
+
+
+LaTeX Warning: Reference `canonical' on page 20 undefined on input line 502.
+
+
+LaTeX Warning: Reference `canonical' on page 20 undefined on input line 502.
+
+
+LaTeX Warning: Reference `atombound' on page 20 undefined on input line 508.
+
+
+LaTeX Warning: Reference `unique' on page 20 undefined on input line 508.
+
+
+LaTeX Warning: Reference `dummy-series' on page 20 undefined on input line 512.
+
+
+
+LaTeX Warning: Reference `main' on page 20 undefined on input line 512.
+
+
+LaTeX Warning: Reference `dummy' on page 20 undefined on input line 512.
+
+
+[20]
+
+LaTeX Warning: Reference `all-rigidity' on page 21 undefined on input line 529.
+
+
+
+LaTeX Warning: Reference `dummy-series' on page 21 undefined on input line 529.
+
+
+
+LaTeX Warning: Reference `atombound' on page 21 undefined on input line 531.
+
+
+LaTeX Warning: Reference `nocancel' on page 21 undefined on input line 531.
+
+
+LaTeX Warning: Reference `pairsep' on page 21 undefined on input line 531.
+
+
+LaTeX Warning: Reference `nested' on page 21 undefined on input line 531.
+
+
+LaTeX Warning: Reference `abstract-reconstruct' on page 21 undefined on input l
+ine 531.
+
+
+LaTeX Warning: Reference `weightedbasis' on page 21 undefined on input line 531
+.
+
+
+LaTeX Warning: Reference `dummy-series' on page 21 undefined on input line 533.
+
+
+
+LaTeX Warning: Reference `exact' on page 21 undefined on input line 533.
+
+
+LaTeX Warning: Reference `dummy' on page 21 undefined on input line 533.
+
+
+[21]
+
+LaTeX Warning: Reference `monoid-lifts' on page 22 undefined on input line 560.
+
+
+
+LaTeX Warning: Reference `queue' on page 22 undefined on input line 560.
+
+
+LaTeX Warning: Reference `queue' on page 22 undefined on input line 562.
+
+
+LaTeX Warning: Reference `depth-upper' on page 22 undefined on input line 564.
+
+
+LaTeX Warning: Reference `all-rigidity' on page 22 undefined on input line 570.
+
+
+
+[22]
+
+LaTeX Warning: Reference `facet-rec' on page 23 undefined on input line 574.
+
+
+LaTeX Warning: Reference `certcounts' on page 23 undefined on input line 574.
+
+
+LaTeX Warning: Reference `recovery' on page 23 undefined on input line 591.
+
+
+[23]
+
+LaTeX Warning: Reference `independentcounts' on page 24 undefined on input line
+ 596.
+
+
+LaTeX Warning: Reference `parity' on page 24 undefined on input line 600.
+
+
+LaTeX Warning: Citation `weights' on page 24 undefined on input line 604.
+
+
+LaTeX Warning: Citation `weights' on page 24 undefined on input line 604.
+
+
+[24]
+
+LaTeX Warning: Reference `all-rigidity' on page 25 undefined on input line 638.
+
+
+
+[25]
+
+LaTeX Warning: Citation `gluing' on page 26 undefined on input line 643.
+
+
+[26]
+[27] (./paper.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `paper.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texmf/fonts/typ
+e1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></us
+r/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/pu
+blic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.p
+fb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/typ
+e1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public
+/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/te
+xmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lms
+y8.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on paper.pdf (27 pages, 471880 bytes).
+Transcript written on paper.log.
