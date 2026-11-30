@@ -303,7 +303,8 @@ theorem flipRow_cons_succ {n : ℕ} (b : Bool) (s : Fin n → Bool) (j : Fin n) 
     flipRow (Fin.cons b s) j.succ = Fin.cons b (flipRow s j) := by
   funext i
   refine Fin.cases ?_ (fun k => ?_) i
-  · simp [flipRow]
+  · have h : (0 : Fin (n+1)) ≠ j.succ := Ne.symm (Fin.succ_ne_zero j)
+    simp [flipRow, h]
   · simp [flipRow]
 
 theorem pivotal_tail_reduced {n : ℕ} (u : Fin n → ℤ) (p q : ℤ)
@@ -315,7 +316,9 @@ theorem pivotal_tail_reduced {n : ℕ} (u : Fin n → ℤ) (p q : ℤ)
   have hrow : s = Fin.cons (s 0) (Fin.cons (tailRow s 0) t) := by
     calc
       s = Fin.cons (s 0) (tailRow s) := (row_cons_tail s).symm
-      _ = _ := congrArg (Fin.cons (s 0)) (row_cons_tail (tailRow s)).symm
+      _ = _ := by
+        exact congrArg (fun r : Fin (n+1) → Bool => Fin.cons (s 0) r)
+          (row_cons_tail (tailRow s)).symm
   have htail : t j = true := hs
   have hwin' : 0 < evalZ (Fin.cons (s 0) (Fin.cons (tailRow s 0) t))
       (Fin.cons p (Fin.cons q u)) := by
